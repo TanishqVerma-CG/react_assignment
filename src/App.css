@@ -1,0 +1,119 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  background: #f0f2f5;
+  font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+  color: #1a1a2e;
+}
+
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 1rem;
+}
+
+.status-input {
+  width: 100%;
+  max-width: 420px;
+  padding: 0.6rem 0.9rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.status-input:focus {
+  border-color: #6366f1;
+}
+
+.card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  padding: 1.8rem;
+  width: 100%;
+  max-width: 420px;
+}
+
+.card h2 {
+  font-size: 1.5rem;
+  margin-bottom: 0.4rem;
+  color: #111827;
+}
+
+.card .bio {
+  color: #6b7280;
+  margin-bottom: 0.6rem;
+  line-height: 1.6;
+}
+
+.card .status-display {
+  font-size: 0.9rem;
+  color: #6366f1;
+  margin-bottom: 1rem;
+  min-height: 1.2rem;
+}
+
+.card ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.2rem;
+}
+
+.card ul li {
+  background: #ede9fe;
+  color: #4f46e5;
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+.card .actions {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.btn {
+  padding: 0.45rem 1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: background 0.2s;
+}
+
+.btn-like {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.btn-like:hover {
+  background: #fecaca;
+}
+
+.btn-toggle {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.btn-toggle:hover {
+  background: #e5e7eb;
+}
+
+.likes-count {
+  font-size: 0.9rem;
+  color: #9ca3af;
+}
